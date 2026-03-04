@@ -1,0 +1,8 @@
+[
+  {
+    "id": "qwen",
+    "name": "Qwen Coder",
+    "command": "qwen",
+    "color": "blue"
+  }
+]
